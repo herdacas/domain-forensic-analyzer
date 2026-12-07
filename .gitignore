@@ -256,3 +256,8 @@ auftragwindows.md
 auftragergebnis.md
 .windows-checkpoint.txt
 *.bundle
+
+# mistral-chat (Node/TypeScript Web-App)
+mistral-chat/node_modules/
+mistral-chat/dist/
+mistral-chat/.env
